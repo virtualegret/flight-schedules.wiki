@@ -1,4 +1,4 @@
-# Welcome to the flight-schedules wiki!
+Welcome to the FSM wiki!
 
 ## Usage
 
