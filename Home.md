@@ -1,5 +1,5 @@
-## Welcome to the flight-schedules wiki!
+# Welcome to the flight-schedules wiki!
 
-### Usage
+## Usage
 
 Please use the sidebar to select wikis on FSM!
